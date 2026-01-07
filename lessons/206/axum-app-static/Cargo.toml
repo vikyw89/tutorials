@@ -5,7 +5,7 @@ edition = "2021"
 
 [dependencies]
 axum = "0.7.5"
-tokio = { version = "1.40.0", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 
 [profile.release]
 debug = false
